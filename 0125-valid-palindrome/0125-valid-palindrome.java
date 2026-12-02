@@ -1,22 +1,30 @@
 class Solution {
     public boolean isPalindrome(String s) {
- s = s.toLowerCase();
+         s = s.toLowerCase();
 
-        StringBuilder sb = new StringBuilder();
+        int left = 0;
+        int right = s.length() - 1;
 
-        for (int i = 0; i < s.length(); i++) {
+        while (left < right) {
 
-            char ch = s.charAt(i);
-
-            if (Character.isLetterOrDigit(ch)) {
-                sb.append(ch);
+            if (!Character.isLetterOrDigit(s.charAt(left))) {
+                left++;
+                continue;
             }
+
+            if (!Character.isLetterOrDigit(s.charAt(right))) {
+                right--;
+                continue;
+            }
+
+            if (s.charAt(left) != s.charAt(right)) {
+                return false;
+            }
+
+            left++;
+            right--;
         }
 
-        String original = sb.toString();
-
-        String reversed = sb.reverse().toString();
-
-        return original.equals(reversed);
+        return true;
     }
 }
