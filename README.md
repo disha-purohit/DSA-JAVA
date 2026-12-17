@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/disha-purohit/DSA-JAVA/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/disha-purohit/DSA-JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/disha-purohit/DSA-JAVA/tree/master/0283-move-zeroes) |
+| [0605-can-place-flowers](https://github.com/disha-purohit/DSA-JAVA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/disha-purohit/DSA-JAVA/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/disha-purohit/DSA-JAVA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0860-lemonade-change](https://github.com/disha-purohit/DSA-JAVA/tree/master/0860-lemonade-change) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/disha-purohit/DSA-JAVA/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/disha-purohit/DSA-JAVA/tree/master/0055-jump-game) |
+| [0605-can-place-flowers](https://github.com/disha-purohit/DSA-JAVA/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/disha-purohit/DSA-JAVA/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/disha-purohit/DSA-JAVA/tree/master/0976-largest-perimeter-triangle) |
 | [1903-largest-odd-number-in-string](https://github.com/disha-purohit/DSA-JAVA/tree/master/1903-largest-odd-number-in-string) |
