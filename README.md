@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/disha-purohit/DSA-JAVA/tree/master/1004-max-consecutive-ones-iii) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/disha-purohit/DSA-JAVA/tree/master/1005-maximize-sum-of-array-after-k-negations) |
+| [1046-last-stone-weight](https://github.com/disha-purohit/DSA-JAVA/tree/master/1046-last-stone-weight) |
 | [1480-running-sum-of-1d-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/1480-running-sum-of-1d-array) |
 | [2640-find-the-score-of-all-prefixes-of-an-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/2640-find-the-score-of-all-prefixes-of-an-array) |
 ## Two Pointers
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/disha-purohit/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/disha-purohit/DSA-JAVA/tree/master/0451-sort-characters-by-frequency) |
+| [1046-last-stone-weight](https://github.com/disha-purohit/DSA-JAVA/tree/master/1046-last-stone-weight) |
 ## Bucket Sort
 |  |
 | ------- |
