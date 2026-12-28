@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/disha-purohit/DSA-JAVA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/disha-purohit/DSA-JAVA/tree/master/0283-move-zeroes) |
 | [0347-top-k-frequent-elements](https://github.com/disha-purohit/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/disha-purohit/DSA-JAVA/tree/master/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/disha-purohit/DSA-JAVA/tree/master/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/disha-purohit/DSA-JAVA/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/disha-purohit/DSA-JAVA/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/disha-purohit/DSA-JAVA/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/disha-purohit/DSA-JAVA/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/disha-purohit/DSA-JAVA/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/disha-purohit/DSA-JAVA/tree/master/0451-sort-characters-by-frequency) |
 | [0976-largest-perimeter-triangle](https://github.com/disha-purohit/DSA-JAVA/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/disha-purohit/DSA-JAVA/tree/master/0977-squares-of-a-sorted-array) |
@@ -200,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/disha-purohit/DSA-JAVA/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/disha-purohit/DSA-JAVA/tree/master/0055-jump-game) |
 | [0409-longest-palindrome](https://github.com/disha-purohit/DSA-JAVA/tree/master/0409-longest-palindrome) |
+| [0435-non-overlapping-intervals](https://github.com/disha-purohit/DSA-JAVA/tree/master/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/disha-purohit/DSA-JAVA/tree/master/0605-can-place-flowers) |
 | [0680-valid-palindrome-ii](https://github.com/disha-purohit/DSA-JAVA/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/disha-purohit/DSA-JAVA/tree/master/0860-lemonade-change) |
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/disha-purohit/DSA-JAVA/tree/master/0005-longest-palindromic-substring) |
 | [0055-jump-game](https://github.com/disha-purohit/DSA-JAVA/tree/master/0055-jump-game) |
+| [0435-non-overlapping-intervals](https://github.com/disha-purohit/DSA-JAVA/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/disha-purohit/DSA-JAVA/tree/master/0509-fibonacci-number) |
 ## Manacher
 |  |
